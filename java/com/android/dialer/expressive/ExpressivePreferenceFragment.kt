@@ -203,6 +203,14 @@ private fun preferenceSymbol(pref: Preference): DialerSymbol {
         key == "call_statistics" -> DialerSymbol.History
         route == "LookupSettingsFragment" || key.contains("lookup") -> DialerSymbol.Search
         route == "LocalVoicemailSettingsFragment" || route == "VoicemailSettingsFragment" || route == "PhoneAccountSelectionFragment" -> DialerSymbol.Voicemail
+        route == "AutoRedialSettingsFragment" || key == "auto_redial_settings" || key == "auto_redial_enabled" || key == "auto_redial_reset_defaults" -> DialerSymbol.Redial
+        key == "auto_redial_speakerphone" -> DialerSymbol.Speaker
+        key == "auto_redial_preserve_sim" -> DialerSymbol.Sim
+        key == "auto_redial_vibrate_on_answer" -> DialerSymbol.Vibrate
+        key == "auto_redial_continue_screen_off" -> DialerSymbol.Lock
+        key == "auto_redial_cancel_on_incoming" -> DialerSymbol.Block
+        key.startsWith("auto_redial_policy_") || key == "auto_redial_mode" -> DialerSymbol.Phone
+        key.startsWith("auto_redial_") -> DialerSymbol.History
         action.contains("ACCESSIBILITY") -> DialerSymbol.Accessibility
         action.contains("BLOCKED") || key.contains("dnd") -> DialerSymbol.Block
         action.contains("SMS") || key.contains("post_call") -> DialerSymbol.Message

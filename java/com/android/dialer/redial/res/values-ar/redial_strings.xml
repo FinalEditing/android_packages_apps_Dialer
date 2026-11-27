@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 RisingOS / Dialer Auto Redial
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<resources>
+    <!-- Main entry & categories -->
+    <string name="auto_redial_title">إعادة الاتصال التلقائي</string>
+    <string name="auto_redial_enable_title">تفعيل إعادة الاتصال التلقائي</string>
+    <string name="auto_redial_enable_summary">إعادة الاتصال تلقائياً بالمكالمات الصادرة عند المشغول أو عدم الرد أو الانقطاع</string>
+    <string name="auto_redial_summary_off">معطّل</string>
+    <string name="auto_redial_summary_on">مفعّل · %1$s · %2$d حالات نشطة</string>
+    <string name="auto_redial_summary_no_conditions">مفعّل · لا توجد حالات محددة</string>
+    <string name="auto_redial_attempts_short">حتى %1$d محاولات</string>
+    <string name="auto_redial_attempts_unlimited_short">محاولات غير محدودة</string>
+
+    <string name="auto_redial_category_general">الإعدادات العامة</string>
+    <string name="auto_redial_category_conditions">الحالات والتوقيت لكل حالة</string>
+    <string name="auto_redial_category_behavior">سلوك المكالمة والتنبيهات</string>
+
+    <!-- General preferences -->
+    <string name="auto_redial_mode_title">طريقة إعادة الاتصال</string>
+    <string name="auto_redial_mode_auto">عدّ تنازلي تلقائي</string>
+    <string name="auto_redial_mode_confirm">تأكيد يدوي قبل الطلب</string>
+
+    <string name="auto_redial_max_attempts_title">الحد الأقصى للمحاولات</string>
+    <string name="auto_redial_attempts_1">محاولة واحدة</string>
+    <string name="auto_redial_attempts_2">محاولتان</string>
+    <string name="auto_redial_attempts_3">3 محاولات</string>
+    <string name="auto_redial_attempts_5">5 محاولات</string>
+    <string name="auto_redial_attempts_10">10 محاولات</string>
+    <string name="auto_redial_attempts_15">15 محاولة</string>
+    <string name="auto_redial_attempts_20">20 محاولة</string>
+    <string name="auto_redial_attempts_unlimited">غير محدود (حتى الرد أو الإلغاء)</string>
+
+    <string name="auto_redial_default_delay_title">المؤقت الافتراضي لإعادة الطلب</string>
+    <string name="auto_redial_delay_immediate">فوري</string>
+    <string name="auto_redial_delay_3s">3 ثوانٍ</string>
+    <string name="auto_redial_delay_5s">5 ثوانٍ</string>
+    <string name="auto_redial_delay_10s">10 ثوانٍ</string>
+    <string name="auto_redial_delay_15s">15 ثانية</string>
+    <string name="auto_redial_delay_30s">30 ثانية</string>
+    <string name="auto_redial_delay_60s">60 ثانية</string>
+    <string name="auto_redial_delay_custom">مؤقت مخصص</string>
+
+    <string name="auto_redial_custom_delay_title">مدة المؤقت المخصص (بالثواني)</string>
+    <string name="auto_redial_custom_delay_dialog_title">أدخل المدة بالثواني (1–300)</string>
+    <string name="auto_redial_custom_delay_summary">%1$d ثانية</string>
+    <string name="auto_redial_custom_delay_invalid">أدخل رقماً بين 1 و 300 ثانية</string>
+
+    <string name="auto_redial_progressive_delay_title">تأخير تصاعدي ذكي</string>
+    <string name="auto_redial_progressive_delay_summary">زيادة المؤقت +5 ثوانٍ بعد كل محاولة فاشلة (بحد أقصى 60 ثانية؛ الوضع الفوري يبقى فورياً)</string>
+
+    <!-- Per-condition policies -->
+    <string name="auto_redial_policy_disabled">معطّل</string>
+    <string name="auto_redial_policy_immediate">طلب فوري</string>
+    <string name="auto_redial_policy_default">استخدام المؤقت الافتراضي</string>
+    <string name="auto_redial_policy_default_resolved">المؤقت الافتراضي (%1$s)</string>
+
+    <string name="auto_redial_policy_busy_title">عندما يكون الخط مشغولاً</string>
+    <string name="auto_redial_policy_rejected_title">عند رفض أو إغلاق المكالمة</string>
+    <string name="auto_redial_policy_no_answer_title">عند عدم الرد</string>
+    <string name="auto_redial_policy_network_error_title">عند فشل الاتصال أو خطأ الشبكة</string>
+    <string name="auto_redial_policy_call_dropped_title">عند انقطاع المكالمة أثناء الحديث</string>
+
+    <!-- Behavior & safety preferences -->
+    <string name="auto_redial_ring_timeout_title">الحد الأقصى لمدة الرنين لكل محاولة</string>
+    <string name="auto_redial_ring_timeout_off">معطّل (الافتراضي من الشبكة)</string>
+    <string name="auto_redial_ring_timeout_15s">15 ثانية</string>
+    <string name="auto_redial_ring_timeout_20s">20 ثانية</string>
+    <string name="auto_redial_ring_timeout_25s">25 ثانية</string>
+    <string name="auto_redial_ring_timeout_30s">30 ثانية</string>
+    <string name="auto_redial_ring_timeout_45s">45 ثانية</string>
+    <string name="auto_redial_ring_timeout_summary_active">إنهاء الرنين بعد %1$s عند عدم الرد والانتقال للمحاولة التالية</string>
+
+    <string name="auto_redial_speakerphone_title">مكبر الصوت تلقائياً عند إعادة الاتصال</string>
+    <string name="auto_redial_speakerphone_summary">تشغيل مكبر الصوت تلقائياً في محاولات إعادة الاتصال</string>
+
+    <string name="auto_redial_vibrate_title">اهتزاز عند الرد</string>
+    <string name="auto_redial_vibrate_summary">تشغيل اهتزاز مميز فور اتصال المكالمة ورد الطرف الآخر</string>
+
+    <string name="auto_redial_preserve_sim_title">الحفاظ على نفس شريحة SIM</string>
+    <string name="auto_redial_preserve_sim_summary">إعادة الاتصال تلقائياً بنفس الشريحة الأصلية دون سؤال</string>
+
+    <string name="auto_redial_cancel_on_incoming_title">إلغاء عند ورود مكالمة</string>
+    <string name="auto_redial_cancel_on_incoming_summary">إيقاف إعادة الاتصال المعلّقة فوراً عند استقبال مكالمة واردة</string>
+
+    <string name="auto_redial_continue_screen_off_title">الاستمرار عند إغلاق الشاشة</string>
+    <string name="auto_redial_continue_screen_off_summary">إبقاء العدّ التنازلي وإعادة الاتصال نشطين حتى عند قفل الشاشة</string>
+
+    <string name="auto_redial_reset_title">إعادة تعيين إعدادات إعادة الاتصال</string>
+    <string name="auto_redial_reset_summary">استعادة جميع المؤقتات والحالات والإعدادات إلى القيم الافتراضية</string>
+    <string name="auto_redial_reset_toast">تمت استعادة إعدادات إعادة الاتصال الافتراضية</string>
+
+    <!-- Trigger labels -->
+    <string name="auto_redial_cause_busy">الخط مشغول</string>
+    <string name="auto_redial_cause_rejected">تم رفض المكالمة</string>
+    <string name="auto_redial_cause_no_answer">لا يوجد رد</string>
+    <string name="auto_redial_cause_network_error">فشل الاتصال</string>
+    <string name="auto_redial_cause_call_dropped">انقطعت المكالمة</string>
+
+    <!-- Live notification, InCall pill & DialerHome banner -->
+    <string name="notification_channel_auto_redial">إعادة الاتصال التلقائي</string>
+    <string name="auto_redial_notif_title">إعادة الاتصال: %1$s</string>
+    <string name="auto_redial_notif_countdown">%1$s · %2$s · إعادة الطلب خلال %3$d ث</string>
+    <string name="auto_redial_notif_immediate">%1$s · %2$s · جارٍ إعادة الطلب فوراً…</string>
+    <string name="auto_redial_notif_confirm">%1$s · %2$s · اضغط لإعادة الاتصال</string>
+    <string name="auto_redial_attempt_of">محاولة %1$d/%2$d</string>
+    <string name="auto_redial_attempt_unlimited">محاولة %1$d</string>
+    <string name="auto_redial_action_now">اتصل الآن</string>
+    <string name="auto_redial_action_cancel">إلغاء</string>
+    <string name="auto_redial_incall_pill">إعادة اتصال تلقائي · %1$s</string>
+    <string name="auto_redial_incall_stop">إيقاف</string>
+    <string name="auto_redial_exhausted_toast">انتهت محاولات إعادة الاتصال (%1$d)</string>
+    <string name="auto_redial_canceled_toast">تم إلغاء إعادة الاتصال التلقائي</string>
+</resources>

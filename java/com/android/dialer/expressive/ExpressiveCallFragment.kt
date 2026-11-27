@@ -182,6 +182,7 @@ open class ExpressiveCallFragment : Fragment(), InCallScreen, InCallButtonUi, Au
         }
         val voicemail = LocalVoicemailManager.getInstance()
         val localVoicemailActive = voicemail?.isVoicemailActiveForCall(voicemailCall) == true
+        val redialSession by com.android.dialer.redial.AutoRedialManager.sessionFlow.collectAsState()
         val name = primaryInfoState.name()?.takeIf { it.isNotBlank() } ?: primaryInfoState.number()?.takeIf { it.isNotBlank() }
             ?: stringResource(R.string.expressive_unknown)
         val number = if (primaryInfoState.numberPresentation() == android.provider.CallLog.Calls.PRESENTATION_ALLOWED)
@@ -250,6 +251,15 @@ open class ExpressiveCallFragment : Fragment(), InCallScreen, InCallButtonUi, Au
                                     CallerNameAndNumber(name, number, compactIdentity)
                                     Spacer(Modifier.height(16.dp))
                                     CallStatus()
+                                    if (!answering) {
+                                        redialSession?.takeIf { it.isActiveInCall }?.let { session ->
+                                            Spacer(Modifier.height(10.dp))
+                                            com.android.dialer.redial.AutoRedialInCallPill(
+                                                session = session,
+                                                onStop = { com.android.dialer.redial.AutoRedialManager.cancelSession() }
+                                            )
+                                        }
+                                    }
                                 }
                             }
                         }, identity = {
@@ -268,6 +278,15 @@ open class ExpressiveCallFragment : Fragment(), InCallScreen, InCallButtonUi, Au
                                 }
                                 Spacer(Modifier.height(if (hyperOs) 10.dp else 16.dp))
                                 CallStatus(hyperOs)
+                                if (!answering) {
+                                    redialSession?.takeIf { it.isActiveInCall }?.let { session ->
+                                        Spacer(Modifier.height(10.dp))
+                                        com.android.dialer.redial.AutoRedialInCallPill(
+                                            session = session,
+                                            onStop = { com.android.dialer.redial.AutoRedialManager.cancelSession() }
+                                        )
+                                    }
+                                }
                             }
                             val spamStatus = primaryInfoState.carrierSpamStatus()
                             if (hyperOs) {

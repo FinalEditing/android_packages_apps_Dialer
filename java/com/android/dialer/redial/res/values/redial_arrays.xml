@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 RisingOS / Dialer Auto Redial
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<resources>
+    <string-array name="auto_redial_mode_entries">
+        <item>@string/auto_redial_mode_auto</item>
+        <item>@string/auto_redial_mode_confirm</item>
+    </string-array>
+    <string-array name="auto_redial_mode_values" translatable="false">
+        <item>auto</item>
+        <item>confirm</item>
+    </string-array>
+
+    <string-array name="auto_redial_max_attempts_entries">
+        <item>@string/auto_redial_attempts_1</item>
+        <item>@string/auto_redial_attempts_2</item>
+        <item>@string/auto_redial_attempts_3</item>
+        <item>@string/auto_redial_attempts_5</item>
+        <item>@string/auto_redial_attempts_10</item>
+        <item>@string/auto_redial_attempts_15</item>
+        <item>@string/auto_redial_attempts_20</item>
+        <item>@string/auto_redial_attempts_unlimited</item>
+    </string-array>
+    <string-array name="auto_redial_max_attempts_values" translatable="false">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>5</item>
+        <item>10</item>
+        <item>15</item>
+        <item>20</item>
+        <item>0</item>
+    </string-array>
+
+    <string-array name="auto_redial_default_delay_entries">
+        <item>@string/auto_redial_delay_immediate</item>
+        <item>@string/auto_redial_delay_3s</item>
+        <item>@string/auto_redial_delay_5s</item>
+        <item>@string/auto_redial_delay_10s</item>
+        <item>@string/auto_redial_delay_15s</item>
+        <item>@string/auto_redial_delay_30s</item>
+        <item>@string/auto_redial_delay_60s</item>
+        <item>@string/auto_redial_delay_custom</item>
+    </string-array>
+    <string-array name="auto_redial_default_delay_values" translatable="false">
+        <item>0</item>
+        <item>3</item>
+        <item>5</item>
+        <item>10</item>
+        <item>15</item>
+        <item>30</item>
+        <item>60</item>
+        <item>custom</item>
+    </string-array>
+
+    <string-array name="auto_redial_policy_entries">
+        <item>@string/auto_redial_policy_disabled</item>
+        <item>@string/auto_redial_policy_immediate</item>
+        <item>@string/auto_redial_policy_default</item>
+        <item>@string/auto_redial_delay_3s</item>
+        <item>@string/auto_redial_delay_5s</item>
+        <item>@string/auto_redial_delay_10s</item>
+        <item>@string/auto_redial_delay_15s</item>
+        <item>@string/auto_redial_delay_30s</item>
+        <item>@string/auto_redial_delay_60s</item>
+    </string-array>
+    <string-array name="auto_redial_policy_values" translatable="false">
+        <item>disabled</item>
+        <item>immediate</item>
+        <item>default</item>
+        <item>3</item>
+        <item>5</item>
+        <item>10</item>
+        <item>15</item>
+        <item>30</item>
+        <item>60</item>
+    </string-array>
+
+    <string-array name="auto_redial_ring_timeout_entries">
+        <item>@string/auto_redial_ring_timeout_off</item>
+        <item>@string/auto_redial_ring_timeout_15s</item>
+        <item>@string/auto_redial_ring_timeout_20s</item>
+        <item>@string/auto_redial_ring_timeout_25s</item>
+        <item>@string/auto_redial_ring_timeout_30s</item>
+        <item>@string/auto_redial_ring_timeout_45s</item>
+    </string-array>
+    <string-array name="auto_redial_ring_timeout_values" translatable="false">
+        <item>0</item>
+        <item>15</item>
+        <item>20</item>
+        <item>25</item>
+        <item>30</item>
+        <item>45</item>
+    </string-array>
+</resources>

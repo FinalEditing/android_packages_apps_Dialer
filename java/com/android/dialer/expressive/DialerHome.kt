@@ -158,6 +158,16 @@ fun DialerHome(
                     }
                 }
             }
+            val redialSession by com.android.dialer.redial.AutoRedialManager.sessionFlow.collectAsState()
+            AnimatedVisibility(visible = redialSession?.isWaitingToDial == true) {
+                redialSession?.takeIf { it.isWaitingToDial }?.let { session ->
+                    com.android.dialer.redial.AutoRedialBanner(
+                        session = session,
+                        onRedialNow = { com.android.dialer.redial.AutoRedialManager.triggerRedialNow() },
+                        onCancel = { com.android.dialer.redial.AutoRedialManager.cancelSession() }
+                    )
+                }
+            }
             Row(Modifier.fillMaxWidth().padding(start = 24.dp, end = 16.dp, top = 12.dp, bottom = 12.dp),
                 verticalAlignment = Alignment.CenterVertically) {
                 Column(Modifier.weight(1f)) {

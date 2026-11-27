@@ -33,4 +33,10 @@
         android:summary="@string/auto_answer_external_audio_summary"
         android:defaultValue="false" />
 
+    <Preference
+        android:key="auto_redial_settings"
+        android:title="@string/auto_redial_title"
+        android:summary="@string/auto_redial_summary_off"
+        android:fragment="com.android.dialer.redial.AutoRedialSettingsFragment" />
+
 </PreferenceScreen>

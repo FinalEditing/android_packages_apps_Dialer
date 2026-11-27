@@ -82,6 +82,7 @@ public final class NotificationChannelManager {
     createIncomingCallChannel(context);
     createOngoingCallChannel(context);
     createMissedCallChannel(context);
+    createAutoRedialChannel(context);
     createDefaultChannel(context);
     VoicemailChannelUtils.createAllChannels(context);
   }
@@ -107,6 +108,7 @@ public final class NotificationChannelManager {
     result.add(NotificationChannelId.INCOMING_CALL);
     result.add(NotificationChannelId.ONGOING_CALL);
     result.add(NotificationChannelId.MISSED_CALL);
+    result.add(NotificationChannelId.AUTO_REDIAL);
     result.add(NotificationChannelId.DEFAULT);
     result.addAll(VoicemailChannelUtils.getAllChannelIds(context));
     return result;
@@ -149,6 +151,20 @@ public final class NotificationChannelManager {
     channel.setShowBadge(true);
     channel.enableLights(true);
     channel.enableVibration(true);
+    channel.setSound(
+        null, new AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_NOTIFICATION).build());
+    context.getSystemService(NotificationManager.class).createNotificationChannel(channel);
+  }
+
+  private static void createAutoRedialChannel(@NonNull Context context) {
+    NotificationChannel channel =
+        new NotificationChannel(
+            NotificationChannelId.AUTO_REDIAL,
+            context.getText(R.string.notification_channel_auto_redial),
+            NotificationManager.IMPORTANCE_LOW);
+    channel.setShowBadge(false);
+    channel.enableLights(false);
+    channel.enableVibration(false);
     channel.setSound(
         null, new AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_NOTIFICATION).build());
     context.getSystemService(NotificationManager.class).createNotificationChannel(channel);

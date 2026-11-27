@@ -176,6 +176,10 @@
             android:exported="false"
             android:foregroundServiceType="microphone" />
 
+        <service
+            android:name="com.android.dialer.redial.AutoRedialService"
+            android:exported="false"
+            android:foregroundServiceType="phoneCall" />
 
         <activity
             android:name="com.android.dialer.voip.VoipCallActivity"

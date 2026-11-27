@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 RisingOS / Dialer Auto Redial
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<resources>
+    <!-- Main entry & categories -->
+    <string name="auto_redial_title">Auto redial</string>
+    <string name="auto_redial_enable_title">Enable auto redial</string>
+    <string name="auto_redial_enable_summary">Automatically redial outgoing calls when busy, unanswered, or disconnected</string>
+    <string name="auto_redial_summary_off">Off</string>
+    <string name="auto_redial_summary_on">On · %1$s · %2$d conditions active</string>
+    <string name="auto_redial_summary_no_conditions">On · No conditions selected</string>
+    <string name="auto_redial_attempts_short">Up to %1$d attempts</string>
+    <string name="auto_redial_attempts_unlimited_short">Unlimited attempts</string>
+
+    <string name="auto_redial_category_general">General</string>
+    <string name="auto_redial_category_conditions">Conditions &amp; timing per case</string>
+    <string name="auto_redial_category_behavior">Call behavior &amp; alerts</string>
+
+    <!-- General preferences -->
+    <string name="auto_redial_mode_title">Redial behavior</string>
+    <string name="auto_redial_mode_auto">Automatic countdown</string>
+    <string name="auto_redial_mode_confirm">Ask before redialing</string>
+
+    <string name="auto_redial_max_attempts_title">Maximum attempts</string>
+    <string name="auto_redial_attempts_1">1 attempt</string>
+    <string name="auto_redial_attempts_2">2 attempts</string>
+    <string name="auto_redial_attempts_3">3 attempts</string>
+    <string name="auto_redial_attempts_5">5 attempts</string>
+    <string name="auto_redial_attempts_10">10 attempts</string>
+    <string name="auto_redial_attempts_15">15 attempts</string>
+    <string name="auto_redial_attempts_20">20 attempts</string>
+    <string name="auto_redial_attempts_unlimited">Unlimited (until answered or canceled)</string>
+
+    <string name="auto_redial_default_delay_title">Default redial timer</string>
+    <string name="auto_redial_delay_immediate">Immediate</string>
+    <string name="auto_redial_delay_3s">3 seconds</string>
+    <string name="auto_redial_delay_5s">5 seconds</string>
+    <string name="auto_redial_delay_10s">10 seconds</string>
+    <string name="auto_redial_delay_15s">15 seconds</string>
+    <string name="auto_redial_delay_30s">30 seconds</string>
+    <string name="auto_redial_delay_60s">60 seconds</string>
+    <string name="auto_redial_delay_custom">Custom timer</string>
+
+    <string name="auto_redial_custom_delay_title">Custom timer duration (seconds)</string>
+    <string name="auto_redial_custom_delay_dialog_title">Enter delay in seconds (1–300)</string>
+    <string name="auto_redial_custom_delay_summary">%1$d seconds</string>
+    <string name="auto_redial_custom_delay_invalid">Enter a number between 1 and 300 seconds</string>
+
+    <string name="auto_redial_progressive_delay_title">Progressive delay</string>
+    <string name="auto_redial_progressive_delay_summary">Increase timer delay by +5s after each failed attempt (up to 60s; immediate mode stays immediate)</string>
+
+    <!-- Per-condition policies -->
+    <string name="auto_redial_policy_disabled">Disabled</string>
+    <string name="auto_redial_policy_immediate">Immediate</string>
+    <string name="auto_redial_policy_default">Use default timer</string>
+    <string name="auto_redial_policy_default_resolved">Default timer (%1$s)</string>
+
+    <string name="auto_redial_policy_busy_title">When line is busy</string>
+    <string name="auto_redial_policy_rejected_title">When call is rejected / declined</string>
+    <string name="auto_redial_policy_no_answer_title">When unanswered (no answer)</string>
+    <string name="auto_redial_policy_network_error_title">On network or call failure</string>
+    <string name="auto_redial_policy_call_dropped_title">When active call drops unexpectedly</string>
+
+    <!-- Behavior & safety preferences -->
+    <string name="auto_redial_ring_timeout_title">Max ring duration per attempt</string>
+    <string name="auto_redial_ring_timeout_off">Disabled (carrier default)</string>
+    <string name="auto_redial_ring_timeout_15s">15 seconds</string>
+    <string name="auto_redial_ring_timeout_20s">20 seconds</string>
+    <string name="auto_redial_ring_timeout_25s">25 seconds</string>
+    <string name="auto_redial_ring_timeout_30s">30 seconds</string>
+    <string name="auto_redial_ring_timeout_45s">45 seconds</string>
+    <string name="auto_redial_ring_timeout_summary_active">Hang up after %1$s if unanswered and retry</string>
+
+    <string name="auto_redial_speakerphone_title">Auto speakerphone on redial</string>
+    <string name="auto_redial_speakerphone_summary">Automatically turn on speakerphone for redial attempts</string>
+
+    <string name="auto_redial_vibrate_title">Vibrate when answered</string>
+    <string name="auto_redial_vibrate_summary">Play a distinct vibration when a redial attempt connects</string>
+
+    <string name="auto_redial_preserve_sim_title">Keep original SIM card</string>
+    <string name="auto_redial_preserve_sim_summary">Redial automatically using the same SIM card without prompting</string>
+
+    <string name="auto_redial_cancel_on_incoming_title">Cancel on incoming call</string>
+    <string name="auto_redial_cancel_on_incoming_summary">Stop pending redials immediately if another call arrives</string>
+
+    <string name="auto_redial_continue_screen_off_title">Continue while screen is off</string>
+    <string name="auto_redial_continue_screen_off_summary">Keep countdown running and place redials even if the display locks</string>
+
+    <string name="auto_redial_reset_title">Reset auto redial settings</string>
+    <string name="auto_redial_reset_summary">Restore all timers, conditions, and behavior options to defaults</string>
+    <string name="auto_redial_reset_toast">Auto redial settings restored to defaults</string>
+
+    <!-- Trigger labels -->
+    <string name="auto_redial_cause_busy">Line busy</string>
+    <string name="auto_redial_cause_rejected">Call rejected</string>
+    <string name="auto_redial_cause_no_answer">No answer</string>
+    <string name="auto_redial_cause_network_error">Call failed</string>
+    <string name="auto_redial_cause_call_dropped">Call dropped</string>
+
+    <!-- Live notification, InCall pill & DialerHome banner -->
+    <string name="notification_channel_auto_redial">Auto redial</string>
+    <string name="auto_redial_notif_title">Auto redial: %1$s</string>
+    <string name="auto_redial_notif_countdown">%1$s · %2$s · Redialing in %3$ds</string>
+    <string name="auto_redial_notif_immediate">%1$s · %2$s · Redialing now…</string>
+    <string name="auto_redial_notif_confirm">%1$s · %2$s · Tap to redial</string>
+    <string name="auto_redial_attempt_of">Attempt %1$d/%2$d</string>
+    <string name="auto_redial_attempt_unlimited">Attempt %1$d</string>
+    <string name="auto_redial_action_now">Redial now</string>
+    <string name="auto_redial_action_cancel">Cancel</string>
+    <string name="auto_redial_incall_pill">Auto redial · %1$s</string>
+    <string name="auto_redial_incall_stop">Stop</string>
+    <string name="auto_redial_exhausted_toast">Auto redial finished after %1$d attempts</string>
+    <string name="auto_redial_canceled_toast">Auto redial canceled</string>
+</resources>

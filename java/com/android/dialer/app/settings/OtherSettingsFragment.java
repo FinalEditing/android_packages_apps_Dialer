@@ -30,17 +30,20 @@ import androidx.preference.PreferenceManager;
 import androidx.preference.SwitchPreferenceCompat;
 
 import com.android.dialer.R;
+import com.android.dialer.redial.RedialPreferences;
 
 public class OtherSettingsFragment extends com.android.dialer.expressive.ExpressivePreferenceFragment
     implements Preference.OnPreferenceChangeListener {
 
   private static final String ENABLE_POST_CALL = "enable_post_call";
   private static final String DISABLE_PROXIMITY_SENSOR = "disable_proximity_sensor";
+  private static final String AUTO_REDIAL_SETTINGS = "auto_redial_settings";
 
   private SharedPreferences mPrefs;
   private boolean mEnabled;
 
   private SwitchPreferenceCompat mEnablePostcall;
+  private Preference mAutoRedialPref;
 
   @Override
   public void onCreatePreferences(@Nullable Bundle savedInstanceState, @Nullable String rootKey) {
@@ -56,9 +59,25 @@ public class OtherSettingsFragment extends com.android.dialer.expressive.Express
     mEnablePostcall.setChecked(mEnabled);
     mEnablePostcall.setOnPreferenceChangeListener(this);
 
+    mAutoRedialPref = findPreference(AUTO_REDIAL_SETTINGS);
+    updateAutoRedialSummary();
+
     if (!showSensorOptions()) {
         SwitchPreferenceCompat disableProximity = findPreference(DISABLE_PROXIMITY_SENSOR);
         getPreferenceScreen().removePreference(disableProximity);
+    }
+  }
+
+  @Override
+  public void onResume() {
+    super.onResume();
+    updateAutoRedialSummary();
+  }
+
+  private void updateAutoRedialSummary() {
+    Context context = getContext();
+    if (mAutoRedialPref != null && context != null) {
+      mAutoRedialPref.setSummary(RedialPreferences.buildOverviewSummary(context));
     }
   }
 

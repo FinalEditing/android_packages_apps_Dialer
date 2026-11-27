@@ -1319,6 +1319,7 @@ public class DialerCall implements VideoTechListener {
 
   public void disconnect() {
     LogUtil.i("DialerCall.disconnect", "");
+    com.android.dialer.redial.AutoRedialManager.onLocalDisconnectRequested(this);
     setState(DialerCallState.DISCONNECTING);
     for (DialerCallListener listener : listeners) {
       listener.onDialerCallUpdate();

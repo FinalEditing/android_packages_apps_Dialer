@@ -351,6 +351,7 @@ public class InCallPresenter implements CallList.Listener, AudioModeProvider.Aud
     this.callList.addListener(activeCallsListener);
 
     com.android.dialer.localvoicemail.LocalVoicemailManager.init(context);
+    com.android.dialer.redial.AutoRedialManager.init(context);
 
     VideoPauseController.getInstance().setUp(this);
 
@@ -848,7 +849,11 @@ public class InCallPresenter implements CallList.Listener, AudioModeProvider.Aud
    */
   @Override
   public void onDisconnect(DialerCall call) {
-    showDialogOrToastForDisconnectedCall(call);
+    boolean autoRedialHandling =
+        com.android.dialer.redial.AutoRedialManager.handleCallDisconnected(call);
+    if (!autoRedialHandling) {
+      showDialogOrToastForDisconnectedCall(call);
+    }
 
     // We need to do the run the same code as onCallListChange.
     onCallListChange(callList);
@@ -861,7 +866,8 @@ public class InCallPresenter implements CallList.Listener, AudioModeProvider.Aud
       EmergencyCallUtil.recordLastEmergencyCallTime(context);
     }
 
-    if (!callList.hasLiveCall()
+    if (!autoRedialHandling
+        && !callList.hasLiveCall()
         && !call.getLogState().isIncoming
         && !isSecretCode(call.getNumber())
         && !call.isVoiceMailNumber()) {
