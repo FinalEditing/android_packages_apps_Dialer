@@ -23,11 +23,11 @@ public class Constants {
   public static final String FILE_PROVIDER_AUTHORITY = "com.android.dialer.files";
 
   public static final String ANNOTATED_CALL_LOG_PROVIDER_AUTHORITY =
-          "com.android.dialer.annotatedcalllog";
+          "com.android.dialer.aosp.annotatedcalllog";
 
   public static final String PHONE_LOOKUP_HISTORY_PROVIDER_AUTHORITY =
           "com.android.dialer.phonelookuphistory";
 
   public static final String PREFERRED_SIM_FALLBACK_PROVIDER_AUTHORITY =
-          "com.android.dialer.preferredsimfallback";
+          "com.android.dialer.aosp.preferredsimfallback";
 }

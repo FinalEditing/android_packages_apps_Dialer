@@ -176,6 +176,7 @@
             android:exported="false"
             android:foregroundServiceType="microphone" />
 
+
         <activity
             android:name="com.android.dialer.voip.VoipCallActivity"
             android:launchMode="singleTop"
@@ -327,7 +328,7 @@
 
         <provider
             android:name="com.android.dialer.calllog.database.AnnotatedCallLogContentProvider"
-            android:authorities="com.android.dialer.annotatedcalllog"
+            android:authorities="com.android.dialer.aosp.annotatedcalllog"
             android:exported="false"
             android:multiprocess="false" />
 
@@ -515,7 +516,7 @@
 
         <provider
             android:name="com.android.dialer.preferredsim.impl.PreferredSimFallbackProvider"
-            android:authorities="com.android.dialer.preferredsimfallback"
+            android:authorities="com.android.dialer.aosp.preferredsimfallback"
             android:exported="true"
             android:multiprocess="false"
             android:readPermission="android.permission.READ_CONTACTS"
@@ -526,7 +527,7 @@
             android:value="true" />
         <meta-data
             android:name="com.android.dialer.PREFERRED_SIM_FALLBACK_AUTHORITY"
-            android:value="com.android.dialer.preferredsimfallback" />
+            android:value="com.android.dialer.aosp.preferredsimfallback" />
 
         <activity android:name="com.android.dialer.rtt.RttTranscriptActivity" />
 
