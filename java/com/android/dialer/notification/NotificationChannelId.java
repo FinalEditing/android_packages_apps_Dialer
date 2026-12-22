@@ -28,6 +28,7 @@ import java.lang.annotation.RetentionPolicy;
   NotificationChannelId.ONGOING_CALL,
   NotificationChannelId.MISSED_CALL,
   NotificationChannelId.AUTO_REDIAL,
+  NotificationChannelId.CALLBACK_REMINDER,
   NotificationChannelId.DEFAULT,
 })
 public @interface NotificationChannelId {
@@ -40,6 +41,8 @@ public @interface NotificationChannelId {
   String MISSED_CALL = "phone_missed_call";
 
   String AUTO_REDIAL = "phone_auto_redial";
+
+  String CALLBACK_REMINDER = "phone_callback_reminder";
 
   String DEFAULT = "phone_default";
 }

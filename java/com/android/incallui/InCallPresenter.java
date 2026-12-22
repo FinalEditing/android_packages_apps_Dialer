@@ -352,6 +352,7 @@ public class InCallPresenter implements CallList.Listener, AudioModeProvider.Aud
 
     com.android.dialer.localvoicemail.LocalVoicemailManager.init(context);
     com.android.dialer.redial.AutoRedialManager.init(context);
+    com.android.dialer.callbackreminder.CallbackReminderCallObserver.init(context);
 
     VideoPauseController.getInstance().setUp(this);
 
